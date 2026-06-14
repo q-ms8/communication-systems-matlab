@@ -1,0 +1,16 @@
+﻿# MATLAB generated files
+*.asv
+*.autosave
+slprj/
+*.slxc
+*.mexw64
+*.mexw32
+*.mexa64
+*.log
+*.bak
+~*
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
